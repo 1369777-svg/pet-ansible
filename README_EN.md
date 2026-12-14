@@ -28,3 +28,7 @@ An Ansible playbook is written to check if the Docker container with the web app
 *(Insert your screenshots here)*
 1. Ansible output with `changed=2` (drift detection and remediation).
 2. `docker ps` and `curl` output confirming the container is running again.
+
+### 📸 Evidence
+![Ansible output](screenshots/ansible_changed.png)
+![Docker and Healthcheck](screenshots/docker_health.png)

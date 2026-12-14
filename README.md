@@ -28,3 +28,7 @@
 *(Сюда вставишь скриншоты)*
 1. Вывод Ansible с `changed=2` (обнаружение и исправление дрейфа).
 2. Вывод `docker ps` и `curl`, подтверждающий, что контейнер снова запущен.
+
+### 📸 Доказательства работы
+![Ansible output](screenshots/ansible_changed.png)
+![Docker and Healthcheck](screenshots/docker_health.png)
